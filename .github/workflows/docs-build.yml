@@ -35,6 +35,7 @@ on:
         description: "specify a version / tag to be uploaded"
         type: string
         required: true
+        default: "2.7.0.dev"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}-${{ github.head_ref }}
